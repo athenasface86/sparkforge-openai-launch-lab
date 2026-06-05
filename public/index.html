@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sparkforge Openai Launch Lab</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="workspace" aria-labelledby="app-title">
+        <div class="composer">
+          <p class="eyebrow">OpenAI launch lab</p>
+          <h1 id="app-title">Sparkforge Openai Launch Lab</h1>
+          <form id="brief-form">
+            <label for="idea">Idea</label>
+            <textarea id="idea" name="idea" rows="8" maxlength="1200">A tiny desktop habit coach that turns calendar gaps into focused 25 minute work sprints.</textarea>
+            <button type="submit">Generate brief</button>
+          </form>
+        </div>
+        <aside class="signal-panel" aria-label="Launch signal">
+          <canvas id="signal-map" width="560" height="380"></canvas>
+        </aside>
+      </section>
+      <section class="brief-grid" id="brief" aria-live="polite"></section>
+    </main>
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
